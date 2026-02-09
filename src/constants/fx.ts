@@ -1,0 +1,1 @@
+export const DEFAULT_RATE_WIGGLE_PCT = 0.002; 
